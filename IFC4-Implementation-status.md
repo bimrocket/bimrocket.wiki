@@ -2,138 +2,138 @@ IFC4 IMPLEMENTATION STATUS
 
 |IFC REPRESENTATION TYPE|SUPPORT|
 |-----------------------|:-----:|
-|` IfcRepresentationItem`|YES|
-|`-- IfcGeometricRepresentationItem`|PARTIAL|
-|`---- IfcAnnotationFillArea`|NO|
-|`---- IfcBooleanResult`|YES|
-|`---- IfcBoundingBox`|NO|
-|`---- IfcCartesianPointList`|YES|
-|`------ IfcCartesianPointList2D`|YES|
-|`------ IfcCartesianPointList3D`|YES|
-|`---- IfcCartesianTransformationOperator`|PARTIAL|
-|`------ IfcCartesianTransformationOperator2D`|YES|
-|`-------- IfcCartesianTransformationOperator2DnonUniform`|NO|
-|`------ IfcCartesianTransformationOperator3D`|NO|
-|`-------- IfcCartesianTransformationOperator3DnonUniform`|NO|
-|`------ IfcReparametrisedCompositeCurveSegment`|NO|
-|`---- IfcCsgPrimitive3D`|NO|
-|`------ IfcBlock`|NO|
-|`------ IfcRectangularPyramid`|NO|
-|`------ IfcRightCircularCone`|NO|
-|`------ IfcRightCircularCylinder`|NO|
-|`------ IfcSphere`|NO|
-|`---- IfcCurve`|PARTIAL|
-|`------ IfcBoundedCurve`|PARTIAL|
-|`-------- IfcBSplineCurve`|NO|
-|`---------- IfcBSplineCurveWithKnots`|NO|
-|`------------ IfcRationalBSplineCurveWithKnots`|NO|
-|`-------- IfcCompositeCurve`|YES|
-|`---------- IfcCompositeCurveOnSurface`|NO|
-|`------------ IfcBoundaryCurve`|NO|
-|`-------------- IfcOuterBoundaryCurve`|NO|
-|`-------- IfcIndexedPolyCurve`|YES|
-|`-------- IfcPolyline`|YES|
-|`-------- IfcTrimmedCurve`|YES|
-|`------ IfcConic`|YES|
-|`-------- IfcCircle`|YES|
-|`-------- IfcEllipse`|IN PROGRESS|
-|`------ IfcLine`|NO|
-|`------ IfcOffsetCurve2D`|NO|
-|`------ IfcOffsetCurve3D`|NO|
-|`------ IfcPcurve`|NO|
-|`------ IfcSurfaceCurve`|NO|
-|`-------- IfcIntersectionCurve`|NO|
-|`-------- IfcSeamCurve`|NO|
-|`---- IfcDirection`|YES|
-|`---- IfcFaceBasedSurfaceModel`|YES|
-|`---- IfcFillAreaStyleHatching`|NO|
-|`---- IfcFillAreaStyleTiles`|NO|
-|`---- IfcGeometricSet`|NO|
-|`------ IfcGeometricCurveSet`|NO|
-|`---- IfcHalfSpaceSolid`|YES|
-|`------ IfcBoxedHalfSpace`|NO|
-|`------ IfcPolygonalBoundedHalfSpace`|YES|
-|`---- IfcLightSource`|NO|
-|`------ IfcLightSourceAmbient`|NO|
-|`------ IfcLightSourceDirectional`|NO|
-|`------ IfcLightSourceGoniometric`|NO|
-|`------ IfcLightSourcePositional`|NO|
-|`-------- IfcLightSourceSpot`|NO|
-|`---- IfcPlacement`|YES|
-|`------ IfcAxis1Placement`|YES|
-|`------ IfcAxis2Placement2D`|YES|
-|`------ IfcAxis2Placement3D`|YES|
-|`---- IfcPlanarExtent`|NO|
-|`------ IfcPlanarBox`|NO|
-|`---- IfcPoint`|YES|
-|`------ IfcCartesianPoint`|YES|
-|`------ IfcPointOnCurve`|NO|
-|`------ IfcPointOnSurface`|NO|
-|`---- IfcSectionedSpine`|NO|
-|`---- IfcShellBasedSurfaceModel`|YES|
-|`---- IfcSolidModel`|PARTIAL|
-|`------ IfcCsgSolid`|NO|
-|`------ IfcManifoldSolidBrep`|YES|
-|`-------- IfcAdvancedBrep`|IN PROGRESS|
-|`---------- IfcAdvancedBrepWithVoids`|NO|
-|`-------- IfcFacetedBrep`|YES|
-|`---------- IfcFacetedBrepWithVoids`|NO|
-|`------ IfcSweptAreaSolid`|YES|
-|`-------- IfcExtrudedAreaSolid`|YES|
-|`---------- IfcExtrudedAreaSolidTapered`|NO|
-|`-------- IfcFixedReferenceSweptAreaSolid`|NO|
-|`-------- IfcRevolvedAreaSolid`|IN PROGRESS|
-|`---------- IfcRevolvedAreaSolidTapered`|NO|
-|`-------- IfcSurfaceCurveSweptAreaSolid`|IN PROGRESS|
-|`------ IfcSweptDiskSolid`|IN PROGRESS|
-|`-------- IfcSweptDiskSolidPolygonal`|NO|
-|`---- IfcSurface`|NO|
-|`------ IfcBoundedSurface`|NO|
-|`-------- IfcBSplineSurface`|NO|
-|`---------- IfcBSplineSurfaceWithKnots`|NO|
-|`------------ IfcRationalBSplineSurfaceWithKnots`|NO|
-|`-------- IfcCurveBoundedPlane`|NO|
-|`-------- IfcCurveBoundedSurface`|NO|
-|`-------- IfcRectangularTrimmedSurface`|NO|
-|`------ IfcElementarySurface`|NO|
-|`-------- IfcCylindricalSurface`|NO|
-|`-------- IfcPlane`|YES|
-|`-------- IfcSphericalSurface`|NO|
-|`-------- IfcToroidalSurface`|NO|
-|`------ IfcSweptSurface`|NO|
-|`-------- IfcSurfaceOfLinearExtrusion`|NO|
-|`-------- IfcSurfaceOfRevolution`|NO|
-|`---- IfcTessellatedItem`|PARTIAL|
-|`------ IfcIndexedPolygonalFace`|NO|
-|`-------- IfcIndexedPolygonalFaceWithVoids`|NO|
-|`------ IfcTessellatedFaceSet`|YES|
-|`-------- IfcPolygonalFaceSet`|YES|
-|`-------- IfcTriangulatedFaceSet`|YES|
-|`---- IfcTextLiteral`|NO|
-|`------ IfcTextLiteralWithExtent`|NO|
-|`---- IfcVector`|NO|
-|`-- IfcMappedItem`|YES|
-|`-- IfcStyledItem`|YES|
-|`-- IfcTopologicalRepresentationItem`|PARTIAL|
-|`---- IfcConnectedFaceSet`|YES|
-|`------ IfcClosedShell`|YES|
-|`------ IfcOpenShell`|YES|
-|`---- IfcEdge`|YES|
-|`------ IfcEdgeCurve`|NO|
-|`------ IfcOrientedEdge`|YES|
-|`------ IfcSubedge`|NO|
-|`---- IfcFace`|PARTIAL|
-|`------ IfcFaceSurface`|NO|
-|`-------- IfcAdvancedFace`|NO|
-|`---- IfcFaceBound`|YES|
-|`------ IfcFaceOuterBound`|YES|
-|`---- IfcLoop`|YES|
-|`------ IfcEdgeLoop`|YES|
-|`------ IfcPolyLoop`|YES|
-|`------ IfcVertexLoop`|YES|
-|`---- IfcPath`|NO|
-|`---- IfcVertex`|YES|
-|`------ IfcVertexPoint`|YES|
+|`IfcRepresentationItem`|YES|
+|`--IfcGeometricRepresentationItem`|YES|
+|`----IfcAnnotationFillArea`|NO|
+|`----IfcBooleanResult`|YES|
+|`----IfcBoundingBox`|NO|
+|`----IfcCartesianPointList`|YES|
+|`------IfcCartesianPointList2D`|YES|
+|`------IfcCartesianPointList3D`|YES|
+|`----IfcCartesianTransformationOperator`|YES|
+|`------IfcCartesianTransformationOperator2D`|YES|
+|`--------IfcCartesianTransformationOperator2DnonUniform`|NO|
+|`------IfcCartesianTransformationOperator3D`|NO|
+|`--------IfcCartesianTransformationOperator3DnonUniform`|NO|
+|`------IfcReparametrisedCompositeCurveSegment`|NO|
+|`----IfcCsgPrimitive3D`|NO|
+|`------IfcBlock`|NO|
+|`------IfcRectangularPyramid`|NO|
+|`------IfcRightCircularCone`|NO|
+|`------IfcRightCircularCylinder`|NO|
+|`------IfcSphere`|NO|
+|`----IfcCurve`|YES|
+|`------IfcBoundedCurve`|YES|
+|`--------IfcBSplineCurve`|NO|
+|`----------IfcBSplineCurveWithKnots`|NO|
+|`------------IfcRationalBSplineCurveWithKnots`|NO|
+|`--------IfcCompositeCurve`|YES|
+|`----------IfcCompositeCurveOnSurface`|NO|
+|`------------IfcBoundaryCurve`|NO|
+|`--------------IfcOuterBoundaryCurve`|NO|
+|`--------IfcIndexedPolyCurve`|YES|
+|`--------IfcPolyline`|YES|
+|`--------IfcTrimmedCurve`|YES|
+|`------IfcConic`|YES|
+|`--------IfcCircle`|YES|
+|`--------IfcEllipse`|NO|
+|`------IfcLine`|NO|
+|`------IfcOffsetCurve2D`|NO|
+|`------IfcOffsetCurve3D`|NO|
+|`------IfcPcurve`|NO|
+|`------IfcSurfaceCurve`|NO|
+|`--------IfcIntersectionCurve`|NO|
+|`--------IfcSeamCurve`|NO|
+|`----IfcDirection`|YES|
+|`----IfcFaceBasedSurfaceModel`|YES|
+|`----IfcFillAreaStyleHatching`|NO|
+|`----IfcFillAreaStyleTiles`|NO|
+|`----IfcGeometricSet`|NO|
+|`------IfcGeometricCurveSet`|NO|
+|`----IfcHalfSpaceSolid`|YES|
+|`------IfcBoxedHalfSpace`|NO|
+|`------IfcPolygonalBoundedHalfSpace`|YES|
+|`----IfcLightSource`|NO|
+|`------IfcLightSourceAmbient`|NO|
+|`------IfcLightSourceDirectional`|NO|
+|`------IfcLightSourceGoniometric`|NO|
+|`------IfcLightSourcePositional`|NO|
+|`--------IfcLightSourceSpot`|NO|
+|`----IfcPlacement`|YES|
+|`------IfcAxis1Placement`|YES|
+|`------IfcAxis2Placement2D`|YES|
+|`------IfcAxis2Placement3D`|YES|
+|`----IfcPlanarExtent`|NO|
+|`------IfcPlanarBox`|NO|
+|`----IfcPoint`|YES|
+|`------IfcCartesianPoint`|YES|
+|`------IfcPointOnCurve`|NO|
+|`------IfcPointOnSurface`|NO|
+|`----IfcSectionedSpine`|NO|
+|`----IfcShellBasedSurfaceModel`|YES|
+|`----IfcSolidModel`|YES|
+|`------IfcCsgSolid`|NO|
+|`------IfcManifoldSolidBrep`|YES|
+|`--------IfcAdvancedBrep`|NO|
+|`----------IfcAdvancedBrepWithVoids`|NO|
+|`--------IfcFacetedBrep`|YES|
+|`----------IfcFacetedBrepWithVoids`|NO|
+|`------IfcSweptAreaSolid`|YES|
+|`--------IfcExtrudedAreaSolid`|YES|
+|`----------IfcExtrudedAreaSolidTapered`|NO|
+|`--------IfcFixedReferenceSweptAreaSolid`|NO|
+|`--------IfcRevolvedAreaSolid`|NO|
+|`----------IfcRevolvedAreaSolidTapered`|NO|
+|`--------IfcSurfaceCurveSweptAreaSolid`|NO|
+|`------IfcSweptDiskSolid`|NO|
+|`--------IfcSweptDiskSolidPolygonal`|NO|
+|`----IfcSurface`|NO|
+|`------IfcBoundedSurface`|NO|
+|`--------IfcBSplineSurface`|NO|
+|`----------IfcBSplineSurfaceWithKnots`|NO|
+|`------------IfcRationalBSplineSurfaceWithKnots`|NO|
+|`--------IfcCurveBoundedPlane`|NO|
+|`--------IfcCurveBoundedSurface`|NO|
+|`--------IfcRectangularTrimmedSurface`|NO|
+|`------IfcElementarySurface`|NO|
+|`--------IfcCylindricalSurface`|NO|
+|`--------IfcPlane`|YES|
+|`--------IfcSphericalSurface`|NO|
+|`--------IfcToroidalSurface`|NO|
+|`------IfcSweptSurface`|NO|
+|`--------IfcSurfaceOfLinearExtrusion`|NO|
+|`--------IfcSurfaceOfRevolution`|NO|
+|`----IfcTessellatedItem`|YES|
+|`------IfcIndexedPolygonalFace`|NO|
+|`--------IfcIndexedPolygonalFaceWithVoids`|NO|
+|`------IfcTessellatedFaceSet`|YES|
+|`--------IfcPolygonalFaceSet`|YES|
+|`--------IfcTriangulatedFaceSet`|YES|
+|`----IfcTextLiteral`|NO|
+|`------IfcTextLiteralWithExtent`|NO|
+|`----IfcVector`|NO|
+|`--IfcMappedItem`|YES|
+|`--IfcStyledItem`|YES|
+|`--IfcTopologicalRepresentationItem`|YES|
+|`----IfcConnectedFaceSet`|YES|
+|`------IfcClosedShell`|YES|
+|`------IfcOpenShell`|YES|
+|`----IfcEdge`|YES|
+|`------IfcEdgeCurve`|NO|
+|`------IfcOrientedEdge`|YES|
+|`------IfcSubedge`|NO|
+|`----IfcFace`|YES|
+|`------IfcFaceSurface`|NO|
+|`--------IfcAdvancedFace`|NO|
+|`----IfcFaceBound`|YES|
+|`------IfcFaceOuterBound`|YES|
+|`----IfcLoop`|YES|
+|`------IfcEdgeLoop`|YES|
+|`------IfcPolyLoop`|YES|
+|`------IfcVertexLoop`|YES|
+|`----IfcPath`|NO|
+|`----IfcVertex`|YES|
+|`------IfcVertexPoint`|YES|
 
 
 |IFC PROFILE TYPE|SUPPORT|
@@ -151,15 +151,64 @@ IFC4 IMPLEMENTATION STATUS
 |`----IfcCircleProfileDef`|YES|
 |`------IfcCircleHollowProfileDef`|YES|
 |`----IfcCShapeProfileDef`|NO|
-|`----IfcEllipseProfileDef`|NO|
+|`----IfcEllipseProfileDef`|YES|
 |`----IfcIShapeProfileDef`|YES|
 |`----IfcLShapeProfileDef`|YES|
 |`----IfcRectangleProfileDef`|YES|
-|`------IfcRectangleHollowProfileDef`|NO|
+|`------IfcRectangleHollowProfileDef`|YES|
 |`------IfcRoundedRectangleProfileDef`|NO|
-|`----IfcTrapeziumProfileDef`|NO|
+|`----IfcTrapeziumProfileDef`|YES|
 |`----IfcTShapeProfileDef`|YES|
 |`----IfcUShapeProfileDef`|NO|
 |`----IfcZShapeProfileDef`|NO|
 
-
+|IFC RELATIONSHIP TYPE|SUPPORT|
+|---------------------|:-----:|
+|`IfcRelationship`|YES|
+|`--IfcRelAssigns`|YES|
+|`----IfcRelAssignsToActor`|NO|
+|`----IfcRelAssignsToControl`|NO|
+|`----IfcRelAssignsToGroup`|YES|
+|`------IfcRelAssignsToGroupByFactor`|NO|
+|`----IfcRelAssignsToProcess`|NO|
+|`----IfcRelAssignsToProduct`|NO|
+|`----IfcRelAssignsToResource`|NO|
+|`--IfcRelAssociates`|YES|
+|`----IfcRelAssociatesApproval`|NO|
+|`----IfcRelAssociatesClassification`|YES|
+|`----IfcRelAssociatesConstraint`|NO|
+|`----IfcRelAssociatesDocument`|NO|
+|`----IfcRelAssociatesLibrary`|NO|
+|`----IfcRelAssociatesMaterial`|NO|
+|`--IfcRelConnects`|YES|
+|`----IfcRelConnectsElements`|NO|
+|`------IfcRelConnectsPathElements`|NO|
+|`------IfcRelConnectsWithRealizingElements`|NO|
+|`----IfcRelConnectsPorts`|NO|
+|`----IfcRelConnectsPortToElement`|YES|
+|`----IfcRelConnectsStructuralActivity`|NO|
+|`----IfcRelConnectsStructuralMember`|NO|
+|`------IfcRelConnectsWithEccentricity`|NO|
+|`----IfcRelContainedInSpatialStructure`|YES|
+|`----IfcRelCoversBldgElements`|NO|
+|`----IfcRelCoversSpaces`|NO|
+|`----IfcRelFillsElement`|YES|
+|`----IfcRelFlowControlElements`|NO|
+|`----IfcRelInterferesElements`|NO|
+|`----IfcRelReferencedInSpatialStructure`|NO|
+|`----IfcRelSequence`|NO|
+|`----IfcRelServicesBuildings`|NO|
+|`----IfcRelSpaceBoundary`|NO|
+|`------IfcRelSpaceBoundary1stLevel`|NO|
+|`--------IfcRelSpaceBoundary2ndLevel`|NO|
+|`--IfcRelDeclares`|NO|
+|`--IfcRelDecomposes`|YES|
+|`----IfcRelAggregates`|YES|
+|`----IfcRelNests`|NO|
+|`----IfcRelProjectsElement`|NO|
+|`----IfcRelVoidsElement`|YES|
+|`--IfcRelDefines`|NO|
+|`----IfcRelDefinesByObject`|NO|
+|`----IfcRelDefinesByProperties`|YES|
+|`----IfcRelDefinesByTemplate`|NO|
+|`----IfcRelDefinesByType`|YES|
