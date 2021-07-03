@@ -159,8 +159,8 @@ IFC4 IMPLEMENTATION STATUS
 |`------IfcRoundedRectangleProfileDef`|NO|
 |`----IfcTrapeziumProfileDef`|YES|
 |`----IfcTShapeProfileDef`|YES|
-|`----IfcUShapeProfileDef`|NO|
-|`----IfcZShapeProfileDef`|NO|
+|`----IfcUShapeProfileDef`|YES|
+|`----IfcZShapeProfileDef`|YES|
 
 |IFC RELATIONSHIP TYPE|SUPPORT|
 |---------------------|:-----:|
