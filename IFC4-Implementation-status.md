@@ -36,7 +36,7 @@ IFC4 IMPLEMENTATION STATUS
 |`--------IfcTrimmedCurve`|YES|
 |`------IfcConic`|YES|
 |`--------IfcCircle`|YES|
-|`--------IfcEllipse`|NO|
+|`--------IfcEllipse`|YES|
 |`------IfcLine`|NO|
 |`------IfcOffsetCurve2D`|NO|
 |`------IfcOffsetCurve3D`|NO|
@@ -85,7 +85,7 @@ IFC4 IMPLEMENTATION STATUS
 |`--------IfcRevolvedAreaSolid`|NO|
 |`----------IfcRevolvedAreaSolidTapered`|NO|
 |`--------IfcSurfaceCurveSweptAreaSolid`|NO|
-|`------IfcSweptDiskSolid`|NO|
+|`------IfcSweptDiskSolid`|YES|
 |`--------IfcSweptDiskSolidPolygonal`|NO|
 |`----IfcSurface`|NO|
 |`------IfcBoundedSurface`|NO|
