@@ -82,7 +82,7 @@ IFC4 IMPLEMENTATION STATUS
 |`--------IfcExtrudedAreaSolid`|YES|
 |`----------IfcExtrudedAreaSolidTapered`|NO|
 |`--------IfcFixedReferenceSweptAreaSolid`|NO|
-|`--------IfcRevolvedAreaSolid`|NO|
+|`--------IfcRevolvedAreaSolid`|YES|
 |`----------IfcRevolvedAreaSolidTapered`|NO|
 |`--------IfcSurfaceCurveSweptAreaSolid`|NO|
 |`------IfcSweptDiskSolid`|YES|
