@@ -6,4 +6,4 @@
 4. Copy bimrocket.war inside `<TOMCAT_HOME>/webapps` folder.
 5. Copy bimrocket-server.war inside `<TOMCAT_HOME>/webapps` folder.
 6. Set custom bimrocket-server configuration parameters in `<TOMCAT_HOME>/conf/Catalina/localhost/bimrocket-server.xml` file.
-  The supported parameters can be found in [web.xml](https://github.com/bimrocket/bimrocket/blob/master/bimrocket-server/src/main/webapp/WEB-INF/web.xml)
+  The supported parameters are defined in [web.xml](https://github.com/bimrocket/bimrocket/blob/master/bimrocket-server/src/main/webapp/WEB-INF/web.xml)
