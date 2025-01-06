@@ -1,16 +1,19 @@
 # bimrocket server configuration
 
-Bimrocket server uses the [smallrye-config](https://smallrye.io/smallrye-config) library to define all server configuration parameters. This library follows the [microprofile-config](https://microprofile.io/specifications/microprofile-config-2/) specification which allows obtaining these parameters from multiple sources at the same time (environment variables, JVM properties, external files, etc.).
-By default, bimrocket defines the configuration parameters in a yaml file like this:
+Bimrocket server configuration is managed with the [smallrye-config](https://smallrye.io/smallrye-config) library that follows the [microprofile-config](https://microprofile.io/specifications/microprofile-config-2/) specification. This library can obtain configuration parameters from multiple sources at the same time (environment variables, JVM properties, external files, etc.).
+By default, bimrocket defines these parameters in a yaml file like this:
 
 ```yaml
 # bimrocket-server config
 
 # config locations
+bimrocket:
+  location: ${user.home}/bimrocket
+
 smallrye:
   config:
     locations:
-      - ${user.dir}/config/bimrocket-server.yaml
+      - ${bimrocket.location}/bimrocket-server.yaml
 
 # service config
 services:
@@ -48,9 +51,8 @@ services:
 
   # cloudfs service
   cloudfs:
-    property: user.home
-    directory: cloudfs
-    directories:
+    directory: ${bimrocket.location}/cloudfs
+    folders:
       - models
       - scripts
       - reports
@@ -64,8 +66,7 @@ services:
 
   # print service
   print:
-    property: user.home
-    directory: printsvc
+    directory: ${bimrocket.location}/printsvc
     title: 'Bimrocket print'
     creator: 'Bimrocket PrintService'
 
@@ -84,10 +85,8 @@ services:
   # proxy service
   proxy:
     validUrls:
-      - http://gis.santfeliu.cat/
-      - https://gis.santfeliu.cat/
       - https://api.openai.com/
-      - https://api.bsdd.buildingsmart.org
+      - https://api.bsdd.buildingsmart.org/
     aliases:
       chatgpt:
         url: https://api.openai.com/v1/chat/completions
@@ -101,7 +100,7 @@ databases:
     username: root
     password: orientdb
 ```
-During server startup, a yaml configuration file is created (if not exists) in the path indicated by the `smallrye.config.locations` property. The initial value of this property is `${user.dir}/config/bimrocket-server.xml` but this location can be changed via an environment variable or a JVM property.
+During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
 
 
 
