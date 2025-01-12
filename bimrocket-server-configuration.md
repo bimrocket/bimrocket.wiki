@@ -8,7 +8,7 @@ By default, bimrocket defines these parameters in a yaml file like this:
 
 # config locations
 bimrocket:
-  location: ${user.home}/bimrocket
+  location: ${user.home.slash}/bimrocket
 
 smallrye:
   config:
@@ -21,7 +21,7 @@ services:
   # security service
   security:
     adminPassword: bimrocket
-    passwordPattern: '^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=_\-])(?=\S+$).{8,}$'
+    passwordPattern: '^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=_\-\.])(?=\S+$).{8,}$'
     authorizationCacheTimeout: 300
     userCacheTimeout: 300
     roleCacheTimeout: 300
@@ -35,7 +35,7 @@ services:
     store:
       class: org.bimrocket.service.security.store.SecurityOrientDaoStore
       orient:
-        database: orientdb
+        database: bimdb
 
   # bcf service
   bcf:
@@ -43,7 +43,7 @@ services:
     store:
       class: org.bimrocket.service.bcf.store.BcfOrientDaoStore
       orient:
-        database: orientdb
+        database: bimdb
     mail:
       createTopic:
         subject: '#{project.name}##{index}: #{title} [#{priority}]'
@@ -60,9 +60,6 @@ services:
 
   # ifcdb service
   ifcdb:
-    url: remote:localhost
-    username: root
-    password: orientdb
 
   # print service
   print:
@@ -95,12 +92,20 @@ services:
 
 # database config
 databases:
-  orientdb:
-    url: remote:localhost/bimdb
+  bimdb:
+    url: embedded:${bimrocket.location}/db/bimdb
+    username: root
+    password: orientdb
+  IFC2X3:
+    url: embedded:${bimrocket.location}/db/IFC2X3
+    username: root
+    password: orientdb
+  IFC4:
+    url: embedded:${bimrocket.location}/db/IFC4
     username: root
     password: orientdb
 ```
-During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
+During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home.slash}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
 
 
 
