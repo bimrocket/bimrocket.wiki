@@ -2,12 +2,16 @@
 
 1. Install JDK17.
 2. Install Apache Tomcat 10.1.x ([https://tomcat.apache.org/download-10.cgi](https://tomcat.apache.org/download-10.cgi)).
-3. Install OrientDB (tested with version 3.1.11) ([https://orientdb.org/docs/3.1.x/fiveminute/java.html](https://orientdb.org/docs/3.1.x/fiveminute/java.html)).
-4. Copy bimrocket.war inside `<TOMCAT_HOME>/webapps` folder.
-5. Copy bimrocket-server.war inside `<TOMCAT_HOME>/webapps` folder.
-6. Edit `<TOMCAT_HOME>/conf/catalina.properties` and add this line to set the bimrocket home directory:
-```
-bimrocket.location=<my_location>
-```
-7. Start the tomcat server (`<TOMCAT_HOME>/bin/startup`) 
-8. Once started, a yaml file will be created in `<my_location>/bimrocket-server.yaml`. Edit this file to change the parameters you need and restart the tomcat server for the parameters to take effect.
+3. Copy bimrocket.war inside `<TOMCAT_HOME>/webapps` folder.
+4. Copy bimrocket-server.war inside `<TOMCAT_HOME>/webapps` folder.
+5. Set `bimrocket.location` property that points to the directory that contains the data and the configuration file:
+   - By default `bimrocket.location` points to `${user.home}/bimrocket`.
+   - You can change the default `bimrocket.location` in different ways:
+     - Edit `<TOMCAT_HOME>/conf/catalina.properties` and add this line: `bimrocket.location=<my_location>`
+     - Create an environ variable: `bimrocket.location=<my_location>`
+
+6. Start the tomcat server (`<TOMCAT_HOME>/bin/startup`) 
+7. Once started, a yaml file will be created in `${bimrocket.location}/bimrocket-server.yaml`. Edit this file to change the parameters you need and restart the tomcat server for the parameters to take effect.
+
+By default, OrientDB embedded databases are created automaticaly in `${bimrocket.location}/db`.
+You can change the database urls in `bimrocket-server.yaml` file to create the databases in a remote OrientDB server.
