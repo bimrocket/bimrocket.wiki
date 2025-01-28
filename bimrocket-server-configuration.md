@@ -6,15 +6,6 @@ By default, bimrocket defines these parameters in a yaml file like this:
 ```yaml
 # bimrocket-server config
 
-# config locations
-bimrocket:
-  location: ${user.home.slash}/bimrocket
-
-smallrye:
-  config:
-    locations:
-      - ${bimrocket.location}/bimrocket-server.yaml
-
 # service config
 services:
 
@@ -105,7 +96,7 @@ databases:
     username: root
     password: orientdb
 ```
-During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home.slash}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
+During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
 
 
 
