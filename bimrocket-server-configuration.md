@@ -42,7 +42,7 @@ services:
 
   # cloudfs service
   cloudfs:
-    directory: ${bimrocket.location}/cloudfs
+    directory: ${BIMROCKET_DATA_PATH}/cloudfs
     folders:
       - models
       - scripts
@@ -54,7 +54,7 @@ services:
 
   # print service
   print:
-    directory: ${bimrocket.location}/printsvc
+    directory: ${BIMROCKET_DATA_PATH}/printsvc
     title: 'Bimrocket print'
     creator: 'Bimrocket PrintService'
 
@@ -84,19 +84,19 @@ services:
 # database config
 databases:
   bimdb:
-    url: embedded:${bimrocket.location}/db/bimdb
+    url: embedded:${BIMROCKET_DATA_PATH}/db/bimdb
     username: root
     password: orientdb
   IFC2X3:
-    url: embedded:${bimrocket.location}/db/IFC2X3
+    url: embedded:${BIMROCKET_DATA_PATH}/db/IFC2X3
     username: root
     password: orientdb
   IFC4:
-    url: embedded:${bimrocket.location}/db/IFC4
+    url: embedded:${BIMROCKET_DATA_PATH}/db/IFC4
     username: root
     password: orientdb
 ```
-During server startup, a yaml configuration file is created (if not exists) in this path: `${bimrocket.location}/bimrocket-server.yaml` where `${bimrocket.location}` points to `${user.home}/bimrocket` by default. The value of `bimrocket.location` can be changed  via an environment variable or a JVM property.
+During server startup, a yaml configuration file is created (if not exists) in this path: `${BIMROCKET_DATA_PATH}/bimrocket-server.yaml` where `${BIMROCKET_DATA_PATH}` points to `${user.home}/bimrocket` by default. The value of `BIMROCKET_DATA_PATH` can be changed  via an environment variable or a JVM property.
 
 
 
