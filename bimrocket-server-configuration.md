@@ -28,7 +28,7 @@ services:
       orient:
         database: bimdb
 
- # file service
+  # file service
   file:
     store:
       class: org.bimrocket.service.file.store.filesystem.FileSystemFileStore
