@@ -1,3 +1,3 @@
 # bimrocket server architecture
 
-![bimrocket server architecture](/docs/images/bimrocket_server.svg?raw=true "Bimrocket server architecture")
+![Bimrocket server architecture](https://www.santfeliu.cat/documents/5791104 "Bimrocket server architecture")
