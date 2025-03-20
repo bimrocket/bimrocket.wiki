@@ -46,11 +46,6 @@ BIMROCKET is an open source platform for BIM project management. It features a w
 - Based on [THREE.js](https://threejs.org) library.
 - Built with Maven.
 
-
-![Facility exterior](/docs/images/screenshot1.png?raw=true "Facility exterior")
-
-![Facility interior](/docs/images/screenshot2.png?raw=true "Facility interior")
-
 ## Installation
 Both the bimrocket web application and the bimrocket server are currently distributed as Java war files.
 A Jakarta EE 10 web container (like [Apache Tomcat 10.1](https://tomcat.apache.org/download-10.cgi)) and JDK17+ is required to deploy these applications.
